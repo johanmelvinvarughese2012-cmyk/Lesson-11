@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Donation Form</title>
+</head>
+
+<body>
+
+  <h1>Book Donation Form</h1>
+
+  <form>
+
+    <!-- PART 1: Donor Details -->
+    <fieldset>
+      <legend>Donor Details</legend>
+
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" required>
+      <br><br>
+
+      <label for="donorID">Donor ID:</label>
+      <input type="password" id="donorID" name="donorID" required>
+      <br><br>
+
+      <label for="donationDate">Donation Date:</label>
+      <input type="date" id="donationDate" name="donationDate" required>
+    </fieldset>
+
+    <br>
+
+    <!-- PART 2: Book Details -->
+    <fieldset>
+      <legend>Book Details</legend>
+
+      <label for="category">Book Category:</label>
+      <select id="category" name="category">
+        <option value="fiction">Fiction</option>
+        <option value="science">Science</option>
+        <option value="history">History</option>
+        <option value="education">Education</option>
+      </select>
+
+      <br><br>
+
+      Book Condition:
+      <br>
+
+      <input type="radio" id="likeNew" name="condition" value="Like New">
+      <label for="likeNew">Like New</label>
+      <br>
+
+      <input type="radio" id="good" name="condition" value="Good">
+      <label for="good">Good</label>
+      <br>
+
+      <input type="radio" id="used" name="condition" value="Used">
+      <label for="used">Used</label>
+
+      <br><br>
+
+      <label for="notes">Book Title or Notes:</label>
+      <br>
+      <textarea id="notes" name="notes" rows="4" cols="40"></textarea>
+
+    </fieldset>
+
+    <br>
+
+    <!-- PART 3: Drop-Off Days -->
+    <fieldset>
+      <legend>Drop-Off Day</legend>
+
+      <input type="checkbox" id="monday" name="dropoff" value="Monday">
+      <label for="monday">Monday</label>
+      <br>
+
+      <input type="checkbox" id="wednesday" name="dropoff" value="Wednesday">
+      <label for="wednesday">Wednesday</label>
+      <br>
+
+      <input type="checkbox" id="friday" name="dropoff" value="Friday">
+      <label for="friday">Friday</label>
+
+    </fieldset>
+
+    <br>
+
+    <button type="submit">Donate My Book</button>
+
+  </form>
+
+</body>
+</html>
